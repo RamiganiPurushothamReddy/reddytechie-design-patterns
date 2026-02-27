@@ -5,6 +5,7 @@ public class JobConfig {
 	private int threads;
 	private int batchSize;
 
+
 	public String getExtensionType() {
 		return extensionType;
 	}
@@ -31,7 +32,13 @@ public class JobConfig {
 
 	@Override
 	public String toString() {
-		return "JobConfig [extensionType=" + extensionType + ", threads=" + threads + ", batchSize=" + batchSize + "]";
+	    return """
+	           Job Configuration:
+	           -------------------
+	           Extension Type : %s
+	           Threads        : %d
+	           Batch Size     : %d
+	           """.formatted(extensionType, threads, batchSize);
 	}
 
 }

@@ -7,6 +7,9 @@ public class FactoryTest {
 
 		JobManager jobManager = new JobManager();
 		jobManager.launch("sorting");
+		
+		JobFactoryToReadJSON factoryToReadJSON = new JobFactoryToReadJSON();
+		factoryToReadJSON.newJob("sorting");
 
 	}
 
